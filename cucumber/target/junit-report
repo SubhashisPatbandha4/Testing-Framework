@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="4.833" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-19T19:03:07.634934400Z">
+<testcase classname="User Login" name="Login Using valid Credentials" time="4.662">
+<system-out><![CDATA[
+Given User is on the Login Page.............................................passed
+When User Enters Valid Credentials..........................................passed
+Then User should be loggedin in to the website..............................passed
+]]></system-out>
+</testcase>
+</testsuite>
